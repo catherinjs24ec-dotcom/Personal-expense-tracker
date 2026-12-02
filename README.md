@@ -85,6 +85,4 @@ Created as a Java Mini Project.
 📄 License
 
 This project is open-source and available for educational purposes.
-📄 License
 
-This project is open-source and available for educational purposes.
